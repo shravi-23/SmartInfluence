@@ -1,0 +1,28 @@
+{
+  "macro_mega_metrics": {
+    "rmse": 41156.01850480501,
+    "mae": 12598.60186915185,
+    "mape_pct": 294.53225812180995,
+    "n": 53
+  },
+  "nano_micro_metrics": {
+    "rmse": 16854.542863221577,
+    "mae": 2855.4819063949367,
+    "mape_pct": 327.89184571759347,
+    "n": 1245
+  },
+  "q4_highest_sales_metrics": {
+    "rmse": 50900.518463414766,
+    "mae": 19883.810946752572,
+    "mape_pct": 95.50363329702745,
+    "n": 380
+  },
+  "overall_test_metrics": {
+    "rmse": 25495.338658999033,
+    "mae": 5311.901737225389,
+    "mape_pct": 347.1197133019423,
+    "n": 1520
+  },
+  "proposed_fix": "Two-stage hurdle model: (1) classify whether an influencer will exceed a sales threshold (e.g., top quartile) using a CatBoostClassifier, then (2) regress log1p(TOTAL_SALES) only on predicted positives with a separate regressor tuned on high-sales examples. Alternatively, train per-tier models (nano/micro vs mid/macro/mega) to capture distinct conversion dynamics \u2014 mega-influencers have sparse referral-click signals relative to their audience size, causing the single global model to underfit high-variance viral spikes.",
+  "macro_mega_rmse_ratio_vs_nano_micro": 2.4418353460426307
+}

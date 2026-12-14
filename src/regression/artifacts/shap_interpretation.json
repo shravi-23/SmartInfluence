@@ -1,0 +1,55 @@
+{
+  "top_features": [
+    {
+      "feature": "REFERRAL_LINK_TOTAL_CLICKS",
+      "mean_abs_shap": 0.270954298498083,
+      "interpretation": "Referral link clicks are the strongest proxy for purchase intent \u2014 influencers who drive traffic to brand storefronts tend to convert that attention into measurable sales."
+    },
+    {
+      "feature": "log_clicks",
+      "mean_abs_shap": 0.25816614003667,
+      "interpretation": "The log-transformed click volume captures diminishing returns: each incremental click matters less at very high volumes, but the signal remains the top driver of predicted revenue."
+    },
+    {
+      "feature": "COMMISSION_PERCENTAGE",
+      "mean_abs_shap": 0.18179972889326335,
+      "interpretation": "Higher commission rates correlate with stronger sales performance, likely because top performers negotiate better terms or brands incentivize high-converting partners."
+    },
+    {
+      "feature": "CAMPAIGN_OPT_INS",
+      "mean_abs_shap": 0.18122040343044152,
+      "interpretation": "Campaign opt-in count reflects how many brand campaigns an influencer has committed to \u2014 repeat partnerships signal trust, proven conversion history, and sustained brand relationships that translate into sales."
+    },
+    {
+      "feature": "log_followers",
+      "mean_abs_shap": 0.10105177360937846,
+      "interpretation": "Audience scale still matters after log compression \u2014 larger reach provides more conversion opportunities, though with diminishing returns."
+    }
+  ],
+  "exemplar_cases": [
+    {
+      "case": "high_predicted_sales",
+      "index": 662,
+      "actual_sales": 481073.11,
+      "predicted_sales": 245787.22092515195,
+      "abs_error": 235285.88907484803,
+      "account": "Geometry"
+    },
+    {
+      "case": "low_predicted_sales",
+      "index": 554,
+      "actual_sales": 18.0,
+      "predicted_sales": 26.21760302003742,
+      "abs_error": 8.21760302003742,
+      "account": "ErgoTune"
+    },
+    {
+      "case": "largest_absolute_error",
+      "index": 588,
+      "actual_sales": 428940.05,
+      "predicted_sales": 21573.66746227184,
+      "abs_error": 407366.3825377282,
+      "account": "Just Ingredients"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+model,train_time_sec,inference_latency_ms,log_rmse_on_log_target,dollar_rmse,dollar_mae,dollar_r2,dollar_mape_pct
+Mean predictor,0.0,0.001,1.9833,30826.7271,6308.7,-0.0375,482.6398
+Linear regression,0.01,0.289,1.6799,78885.1407,7932.0294,-5.7937,434.643
+CatBoostRegressor,1.53,0.342,1.5083,25495.3387,5311.9017,0.2904,347.1197

@@ -1,0 +1,7 @@
+{
+  "log_rmse_on_log_target": 1.5083,
+  "dollar_rmse": 25495.3387,
+  "dollar_mae": 5311.9017,
+  "dollar_r2": 0.2904,
+  "dollar_mape_pct": 347.1197
+}
